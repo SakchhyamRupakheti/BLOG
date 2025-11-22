@@ -45,13 +45,3 @@ header h1 a {
 .post-entry h2 a:hover {
     color: red;
 }
-.form-right {
-    width: 100%;
-    display: flex;
-    justify-content: flex-end;
-    padding-right: 40px;
-}
-
-.form-right form {
-    width: 300px;       
-}
